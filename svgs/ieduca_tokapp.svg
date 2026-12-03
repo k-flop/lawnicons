@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:svg="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="192" height="192" viewBox="0 0 192 192" preserveAspectRatio="xMidYMid meet" id="ieduca_tokapp">
+	<path d="M136.04 117.15 C136.04 92.76 110.54 72.43 79.02 72.43 C47.5 72.43 22 92.76 22 117.15 C22 141.54 47.5 161.87 79.02 161.87 C85.49 161.88 91.93 161 98.16 159.27 C100.22 159.06 104.5 170 131.66 170 C127.54 159.64 122.23 146.6 122.15 146.67 C124.9 144.18 127.32 141.33 129.35 138.18 C133.39 131.88 135.7 124.63 136.04 117.15" id="Trazado 1" style="fill:none;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:12;" />
+	<ellipse transform="matrix(0.369973165425867, 0, 0, 0.369973165425867, 156.811266226535, 103.904943763168)" cx="0" cy="0" rx="5.41" ry="5.41" id="Elipse" style="fill:#000000;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:27.03;" />
+	<path d="M71.22 72.43 L78.07 51.2 L59.85 30.58 L117.08 22 L169.92 76.93 L141.58 80.77 L128.09 94.49 C117.48 86.94 93.55 77.37 71.22 72.43 Z" fill-rule="evenodd" id="Stroke 2" style="fill:none;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:12;" />
+	<path d="M77.94 51.07 Q103.15 49.19 115.99 54.24 Q128.84 59.29 143.66 80.49" fill-rule="evenodd" id="Stroke 3" style="fill:none;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:12;" />
+	<path transform="matrix(0.999999998871328, -4.75115200909775e-05, 4.75115200911075e-05, 0.999999998871328, -50.744873419682, 3.48509742147546)" d="M211.35 74.71 L207.55 98.43" fill-rule="evenodd" id="Stroke 4" style="fill:none;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:8;" />
+</svg>
